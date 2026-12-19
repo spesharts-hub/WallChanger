@@ -234,3 +234,7 @@ private fun LabeledSlider(
         Slider(value = value, onValueChange = onChange, valueRange = range)
     }
 }
+
+private fun toast(ctx: android.content.Context, msg: String) {
+    Toast.makeText(ctx, msg, Toast.LENGTH_SHORT).show()
+}
