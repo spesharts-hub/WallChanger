@@ -283,7 +283,7 @@ private fun HomeGlassScreen(
                     },
                     label = { Text("Случайно") }
                 )
-                listOf<Pair<Int, String>>(Store.HOME to "Дом", Store.LOCK to "Экран", Store.BOTH to "Оба").forEach { (mode, title) ->
+                listOf(1 to "Дом", 2 to "Экран", 3 to "Оба").forEach { (mode, title) ->
                     FilterChip(
                         selected = target == mode,
                         onClick = {

@@ -2,6 +2,8 @@
 
 package com.example.wallchanger
 
+import android.widget.Toast
+
 import android.graphics.Bitmap
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.horizontalScroll
